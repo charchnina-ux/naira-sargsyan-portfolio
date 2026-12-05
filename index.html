@@ -7,8 +7,8 @@
 <meta name="description" content="Maison Naira Sargsyan — robes de mariée et de soirée sur mesure à Marseille. 35 ans de savoir-faire artisanal, Made in France.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -28,10 +28,9 @@
   <button class="nav__toggle" id="toggle" aria-label="Menu"><span></span><span></span></button>
 </nav>
 
-<!-- HERO -->
+<!-- HERO: Kept the luxurious Unsplash background -->
 <header class="hero" id="accueil">
   <div class="hero__bg"></div>
-  <div class="hero__overlay"></div>
   <div class="hero__inner">
     <p class="eyebrow reveal">Maison de couture — Marseille · Monaco</p>
     <h1 class="hero__title reveal">La robe de <em>vos rêves</em>,<br>créée pour <em>vous seule</em>.</h1>
@@ -44,239 +43,107 @@
   <a href="#manifeste" class="hero__scroll"><span></span>Défiler</a>
 </header>
 
-<!-- PHILOSOPHY - Modern split layout -->
 <section class="manifeste" id="manifeste">
-  <div class="container">
-    <div class="manifeste__grid">
-      <div class="manifeste__visual reveal">
-        <div class="manifeste__img" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="manifeste__accent"></div>
-      </div>
-      <div class="manifeste__content">
-        <p class="eyebrow reveal">Notre philosophie</p>
-        <div class="manifeste__quote-mark reveal">"</div>
-        <h2 class="display reveal">Parce que chaque femme est unique —<br>par sa personnalité <em>et</em> sa morphologie.</h2>
-        <div class="manifeste__divider reveal"></div>
-        <p class="lead reveal">La créatrice Naira Sargsyan met son expérience et son art au service d'une pièce qui vous ressemble : dessinée, conçue et réalisée exclusivement pour vous, à vos mesures, selon vos envies.</p>
-      </div>
-    </div>
+  <div class="container narrow">
+    <p class="eyebrow center reveal">Notre philosophie</p>
+    <h2 class="display reveal">Parce que chaque femme est unique —<br>par sa personnalité <em>et</em> sa morphologie.</h2>
+    <p class="lead reveal">La créatrice Naira Sargsyan met son expérience et son art au service d'une pièce qui vous ressemble : dessinée, conçue et réalisée exclusivement pour vous, à vos mesures, selon vos envies.</p>
   </div>
 </section>
 
-<!-- COLLECTIONS -->
 <section class="collections" id="collections">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Nos univers</p>
-      <h2 class="display">Les Collections</h2>
-      <div class="section-divider"></div>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">Nos univers</p><h2 class="display">Les Collections</h2></div>
     <div class="collections__grid">
       <article class="coll reveal">
-        <div class="coll__img" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80')">
-          <div class="coll__overlay">
-            <span class="coll__label">Collection Mariée</span>
-          </div>
-        </div>
-        <div class="coll__body">
-          <h3>Robes de Mariée</h3>
-          <p>Osez être exceptionnelle dans une robe unique, au confort inégalable — sirène, trapèze, princesse ou bohème.</p>
-          <a href="#contact" class="link">Voir les créations →</a>
-        </div>
+        <!-- Using your uploaded image -->
+        <div class="coll__img" style="background-image:url('mariee.jpg')"></div>
+        <div class="coll__body"><h3>Robes de Mariée</h3><p>Osez être exceptionnelle dans une robe unique, au confort inégalable — sirène, trapèze, princesse ou bohème.</p><a href="#contact" class="link">Voir les créations →</a></div>
       </article>
       <article class="coll reveal">
-        <div class="coll__img" style="background-image:url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=80')">
-          <div class="coll__overlay">
-            <span class="coll__label">Collection Soirée</span>
-          </div>
-        </div>
-        <div class="coll__body">
-          <h3>Robes de Soirée</h3>
-          <p>Soyez audacieuse : une robe sur mesure adaptée à vos envies, votre style et votre morphologie.</p>
-          <a href="#contact" class="link">Voir les créations →</a>
-        </div>
+        <!-- Using your uploaded image -->
+        <div class="coll__img" style="background-image:url('soiree.jpg')"></div>
+        <div class="coll__body"><h3>Robes de Soirée</h3><p>Soyez audacieuse : une robe sur mesure adaptée à vos envies, votre style et votre morphologie.</p><a href="#contact" class="link">Voir les créations →</a></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- LA MAISON - Modern timeline/cards -->
 <section class="maison" id="maison">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Notre atelier</p>
-      <h2 class="display">La Maison</h2>
-      <div class="section-divider"></div>
-      <p class="section-subtitle reveal">Fondée par la créatrice de mode Naira Sargsyan, la Maison éponyme vous partage son savoir-faire artisanal et ses 35 ans d'expérience.</p>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">Notre atelier</p><h2 class="display">La Maison</h2></div>
     <div class="maison__grid">
-      <div class="maison__card reveal">
-        <div class="maison__number">01</div>
-        <div class="maison__icon">🇫🇷</div>
-        <h4>Made in France</h4>
-        <div class="maison__line"></div>
-        <p>Chaque création est confectionnée et réalisée au sein de notre atelier dans le sud de la France, avec une attention particulière aux détails.</p>
-      </div>
-      <div class="maison__card reveal">
-        <div class="maison__number">02</div>
-        <div class="maison__icon">✨</div>
-        <h4>35 ans d'expérience</h4>
-        <div class="maison__line"></div>
-        <p>Bénéficiez d'un savoir-faire artisanal pour un confort inégalé et des finitions sans failles au sein de votre robe haut de gamme.</p>
-      </div>
-      <div class="maison__card reveal">
-        <div class="maison__number">03</div>
-        <div class="maison__icon">👗</div>
-        <h4>Personnalisation</h4>
-        <div class="maison__line"></div>
-        <p>Soyez accompagnée étape par étape par notre créatrice, de la conception sur-mesure de votre création à la dernière retouche.</p>
-      </div>
+      <div class="pill reveal"><span class="pill__num">01</span><h4>Made in France</h4><p>Chaque création est confectionnée dans notre atelier du sud de la France.</p></div>
+      <div class="pill reveal"><span class="pill__num">02</span><h4>35 ans d'expérience</h4><p>Un savoir-faire artisanal pour des finitions sans faille et un confort rare.</p></div>
+      <div class="pill reveal"><span class="pill__num">03</span><h4>Personnalisation</h4><p>Accompagnée de la première esquisse à la dernière retouche.</p></div>
     </div>
   </div>
 </section>
 
-<!-- CELEBRITIES MARQUEE -->
 <section class="marquee reveal">
   <p class="marquee__label">Elles nous ont fait confiance</p>
-  <div class="marquee__track">
-    <div class="marquee__row">
-      <span>Adriana Karembeu</span><span>·</span><span>Frédéric Zeitoun</span><span>·</span><span>Emma Gongora</span><span>·</span><span>Muriel Hurtis</span><span>·</span><span>Rachel Trapani</span><span>·</span><span>Enora Hope</span><span>·</span><span>Emma Cerchi</span>
-      <span>Adriana Karembeu</span><span>·</span><span>Frédéric Zeitoun</span><span>·</span><span>Emma Gongora</span><span>·</span><span>Muriel Hurtis</span><span>·</span><span>Rachel Trapani</span><span>·</span><span>Enora Hope</span><span>·</span><span>Emma Cerchi</span>
-    </div>
-  </div>
+  <div class="marquee__track"><div class="marquee__row">
+    <span>Adriana Karembeu</span><span>Frédéric Zeitoun</span><span>Emma Gongora</span><span>Muriel Hurtis</span><span>Rachel Trapani</span><span>Enora Hope</span><span>Emma Cerchi</span>
+    <span>Adriana Karembeu</span><span>Frédéric Zeitoun</span><span>Emma Gongora</span><span>Muriel Hurtis</span><span>Rachel Trapani</span><span>Enora Hope</span><span>Emma Cerchi</span>
+  </div></div>
 </section>
 
-<!-- GALERIE - Modern masonry -->
 <section class="galerie" id="galerie">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Inspirations</p>
-      <h2 class="display">La Galerie</h2>
-      <div class="section-divider"></div>
-    </div>
+    <div class="section-head reveal"><p class="eyebrow">Inspirations</p><h2 class="display">La Galerie</h2></div>
     <div class="galerie__grid">
-      <div class="galerie__item g1 reveal">
-        <div class="galerie__img" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="galerie__caption">Robe de mariée</div>
-      </div>
-      <div class="galerie__item g2 reveal">
-        <div class="galerie__img" style="background-image:url('https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="galerie__caption">Détail couture</div>
-      </div>
-      <div class="galerie__item g3 reveal">
-        <div class="galerie__img" style="background-image:url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="galerie__caption">Robe de soirée</div>
-      </div>
-      <div class="galerie__item g4 reveal">
-        <div class="galerie__img" style="background-image:url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="galerie__caption">L'atelier</div>
-      </div>
-      <div class="galerie__item g5 reveal">
-        <div class="galerie__img" style="background-image:url('https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=800&q=80')"></div>
-        <div class="galerie__caption">Silhouette</div>
-      </div>
+      <!-- Using your uploaded images -->
+      <div class="g1 reveal" role="img" aria-label="Robe de mariée" style="background-image:url('mariee.jpg')"></div>
+      <div class="g2 reveal" role="img" aria-label="Robe de soirée" style="background-image:url('soiree.jpg')"></div>
+      <div class="g3 reveal" role="img" aria-label="Mariage" style="background-image:url('galerie1.jpg')"></div>
+      <div class="g4 reveal" role="img" aria-label="Atelier" style="background-image:url('creatrice.jpg')"></div>
+      <div class="g5 reveal" role="img" aria-label="La Créatrice" style="background-image:url('creatrice.jpg')"></div>
     </div>
   </div>
 </section>
 
-<!-- LA CREATRICE - Fixed with reliable image -->
 <section class="creatrice" id="creatrice">
   <div class="container split">
-    <div class="creatrice__visual reveal">
-      <div class="creatrice__img" style="background-image:url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80')"></div>
-      <div class="creatrice__frame"></div>
-    </div>
+    <!-- FIXED: This will now show your uploaded creatrice.jpg perfectly -->
+    <div class="creatrice__img reveal" style="background-image:url('creatrice.jpg')"></div>
     <div class="creatrice__text">
       <p class="eyebrow reveal">La créatrice</p>
       <h2 class="display reveal">Naira Sargsyan</h2>
-      <div class="creatrice__divider reveal"></div>
       <p class="reveal">Depuis plus de 30 ans, Naira crée de A à Z des robes qui mettent en valeur celles qui les portent. Chaque pièce épouse parfaitement vos formes et donne vie à la robe de vos rêves.</p>
-      <p class="creatrice__quote reveal">« Soyez unique et faites ressortir ce qu'il y a de plus beau en vous. »</p>
+      <p class="reveal">« Soyez unique et faites ressortir ce qu'il y a de plus beau en vous. »</p>
       <a href="#contact" class="btn btn--ink reveal">Rencontrer la créatrice</a>
     </div>
   </div>
 </section>
 
-<!-- AVIS - Complete modern redesign -->
 <section class="avis" id="avis">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow center">Témoignages</p>
-      <h2 class="display center">Elles parlent de nous</h2>
-      <div class="section-divider center"></div>
-      <p class="avis__rating reveal">★★★★★ <span>Note Google 5,0 · 95 avis</span></p>
-    </div>
-    <div class="avis__grid">
-      <article class="avis__card reveal">
-        <div class="avis__quote-mark">"</div>
-        <p class="avis__text">Une créatrice exceptionnelle que je recommande les yeux fermés. Elle a réussi à transformer une simple image en un véritable rêve. Le résultat était encore plus beau que ce que j'avais imaginé.</p>
-        <div class="avis__author">
-          <div class="avis__initials">SD</div>
-          <div>
-            <strong>Salomé Dray</strong>
-            <span>Mariée 2024</span>
-          </div>
-        </div>
-      </article>
-      <article class="avis__card reveal">
-        <div class="avis__quote-mark">"</div>
-        <p class="avis__text">J'ai eu la robe de mariée que je voulais. Je l'ai rêvée et Naira l'a réalisée avec perfection. Il est rare de trouver les compétences d'une créatrice qui maîtrise parfaitement son métier.</p>
-        <div class="avis__author">
-          <div class="avis__initials">M</div>
-          <div>
-            <strong>Maxine</strong>
-            <span>Mariée 2024</span>
-          </div>
-        </div>
-      </article>
-      <article class="avis__card reveal">
-        <div class="avis__quote-mark">"</div>
-        <p class="avis__text">Aux doigts de fée. Les délais parfaitement respectés, une écoute rare. Au-delà de son immense talent, c'est une femme fabuleuse, rayonnante et bienveillante.</p>
-        <div class="avis__author">
-          <div class="avis__initials">LJ</div>
-          <div>
-            <strong>Lili Jamgotchian</strong>
-            <span>Mariée 2024</span>
-          </div>
-        </div>
-      </article>
+  <div class="container narrow">
+    <div class="section-head reveal"><p class="eyebrow center">Note Google 5,0 ★</p><h2 class="display">Elles parlent de nous</h2></div>
+    <div class="slider reveal" id="slider">
+      <div class="slider__track" id="track">
+        <blockquote class="slide"><p>« Une créatrice exceptionnelle que je recommande les yeux fermés. Elle a transformé une simple image en un véritable rêve. »</p><cite>— Salomé D.</cite></blockquote>
+        <blockquote class="slide"><p>« J'ai eu la robe que je voulais. Je l'ai rêvée et Naira l'a réalisée avec perfection. »</p><cite>— Maxine</cite></blockquote>
+        <blockquote class="slide"><p>« Aux doigts de fée. Les délais parfaitement respectés, une écoute rare. »</p><cite>— Lili J.</cite></blockquote>
+      </div>
+      <div class="slider__dots" id="dots"></div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="container">
-    <div class="contact__inner">
-      <p class="eyebrow center reveal">Votre satisfaction, notre engagement</p>
-      <h2 class="display center reveal">Prenez rendez-vous à l'atelier</h2>
-      <div class="section-divider center reveal"></div>
-      <div class="contact__grid">
-        <div class="contact__card reveal">
-          <div class="contact__icon">📍</div>
-          <h4>Adresse</h4>
-          <p>184 boulevard de Sainte Marguerite<br>13009 Marseille</p>
-        </div>
-        <div class="contact__card reveal">
-          <div class="contact__icon">📞</div>
-          <h4>Téléphone</h4>
-          <p>+33 4 91 XX XX XX</p>
-        </div>
-        <div class="contact__card reveal">
-          <div class="contact__icon">✉️</div>
-          <h4>Email</h4>
-          <p>contact@nairasargsyan.com</p>
-        </div>
-      </div>
-      <a href="mailto:contact@nairasargsyan.com" class="btn btn--gold reveal">Demander un rendez-vous</a>
+    <p class="eyebrow center reveal">Votre satisfaction, notre engagement</p>
+    <h2 class="display center reveal">Prenez rendez-vous à l'atelier</h2>
+    <div class="contact__grid">
+      <div class="contact__card reveal"><h4>📍 Adresse</h4><p>184 boulevard de Sainte Marguerite<br>13009 Marseille</p></div>
+      <div class="contact__card reveal"><h4>📞 Téléphone</h4><p>+33 4 91 XX XX XX</p></div>
+      <div class="contact__card reveal"><h4>✉️ Email</h4><p>contact@nairasargsyan.com</p></div>
     </div>
+    <a href="mailto:contact@nairasargsyan.com" class="btn btn--gold reveal">Demander un rendez-vous</a>
   </div>
 </section>
 
-<footer class="footer">
-  <p>© 2026 Maison Naira Sargsyan — Créatrice de robes sur mesure · Marseille · Made in France</p>
-</footer>
-
+<footer class="footer"><p>© 2026 Maison Naira Sargsyan — Créatrice de robes sur mesure · Marseille · Made in France</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
