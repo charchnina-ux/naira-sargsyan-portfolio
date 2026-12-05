@@ -33,9 +33,30 @@ section{padding:7rem 0}
 /* nav */
 .nav{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;padding:1.4rem 5%;z-index:100;transition:.4s}
 .nav.scrolled{background:rgba(247,243,236,.92);backdrop-filter:blur(10px);padding:.9rem 5%;box-shadow:0 1px 20px rgba(0,0,0,.06)}
-.nav__logo{font-family:var(--serif);font-size:1.5rem;color:#fff;text-decoration:none;letter-spacing:.05em;transition:.4s}
-.nav__logo span{font-style:italic}
-.nav.scrolled .nav__logo{color:var(--ink)}
+/* Brand logo (replaces text logo) */
+.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.brand__name{
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:1.3rem;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--gold);
+  transition:color .4s;
+}
+.brand__tag{
+  font-family:var(--sans);
+  font-weight:300;
+  font-size:.58rem;
+  letter-spacing:.55em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-top:.55rem;
+  opacity:.8;
+}
+/* keep gold in BOTH nav states (transparent + scrolled) */
+.nav.scrolled .brand__name,
+.nav.scrolled .brand__tag{color:var(--gold-d)}
 .nav__menu{display:flex;gap:2.2rem;list-style:none;align-items:center}
 .nav__menu a{color:#fff;text-decoration:none;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;transition:.3s}
 .nav.scrolled .nav__menu a{color:var(--ink)}
