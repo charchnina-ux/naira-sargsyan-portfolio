@@ -166,3 +166,5 @@ section{padding:7rem 0}
   .g4{grid-row:span 1}
   section{padding:4.5rem 0}
 }
+.brand__name{font-size:1.05rem;letter-spacing:.18em}
+.brand__tag{font-size:.5rem;letter-spacing:.4em;margin-top:.35rem}
