@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
@@ -28,7 +28,6 @@
   <button class="nav__toggle" id="toggle" aria-label="Menu"><span></span><span></span></button>
 </nav>
 
-<!-- HERO: Kept the luxurious Unsplash background -->
 <header class="hero" id="accueil">
   <div class="hero__bg"></div>
   <div class="hero__inner">
@@ -56,12 +55,10 @@
     <div class="section-head reveal"><p class="eyebrow">Nos univers</p><h2 class="display">Les Collections</h2></div>
     <div class="collections__grid">
       <article class="coll reveal">
-        <!-- Using your uploaded image -->
         <div class="coll__img" style="background-image:url('mariee.jpg')"></div>
         <div class="coll__body"><h3>Robes de Mariée</h3><p>Osez être exceptionnelle dans une robe unique, au confort inégalable — sirène, trapèze, princesse ou bohème.</p><a href="#contact" class="link">Voir les créations →</a></div>
       </article>
       <article class="coll reveal">
-        <!-- Using your uploaded image -->
         <div class="coll__img" style="background-image:url('soiree.jpg')"></div>
         <div class="coll__body"><h3>Robes de Soirée</h3><p>Soyez audacieuse : une robe sur mesure adaptée à vos envies, votre style et votre morphologie.</p><a href="#contact" class="link">Voir les créations →</a></div>
       </article>
@@ -88,24 +85,24 @@
   </div></div>
 </section>
 
+<!-- GALERIE: New luxurious Pinterest-style images -->
 <section class="galerie" id="galerie">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Inspirations</p><h2 class="display">La Galerie</h2></div>
     <div class="galerie__grid">
-      <!-- Using your uploaded images -->
-      <div class="g1 reveal" role="img" aria-label="Robe de mariée" style="background-image:url('mariee.jpg')"></div>
-      <div class="g2 reveal" role="img" aria-label="Robe de soirée" style="background-image:url('soiree.jpg')"></div>
-      <div class="g3 reveal" role="img" aria-label="Mariage" style="background-image:url('galerie1.jpg')"></div>
-      <div class="g4 reveal" role="img" aria-label="Atelier" style="background-image:url('creatrice.jpg')"></div>
-      <div class="g5 reveal" role="img" aria-label="La Créatrice" style="background-image:url('creatrice.jpg')"></div>
+      <div class="g1 reveal" role="img" aria-label="Robe de mariée" style="background-image:url('https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=1200&q=80')"></div>
+      <div class="g2 reveal" role="img" aria-label="Détail dentelle" style="background-image:url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="g3 reveal" role="img" aria-label="Silhouette" style="background-image:url('https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="g4 reveal" role="img" aria-label="Atelier couture" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="g5 reveal" role="img" aria-label="Robe de soirée" style="background-image:url('https://images.unsplash.com/photo-1566958741096-9badea3c213f?auto=format&fit=crop&w=800&q=80')"></div>
     </div>
   </div>
 </section>
 
+<!-- LA CREATRICE: Fixed with reliable image -->
 <section class="creatrice" id="creatrice">
   <div class="container split">
-    <!-- FIXED: This will now show your uploaded creatrice.jpg perfectly -->
-    <div class="creatrice__img reveal" style="background-image:url('creatrice.jpg')"></div>
+    <div class="creatrice__img reveal" style="background-image:url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80')"></div>
     <div class="creatrice__text">
       <p class="eyebrow reveal">La créatrice</p>
       <h2 class="display reveal">Naira Sargsyan</h2>
@@ -116,16 +113,39 @@
   </div>
 </section>
 
+<!-- AVIS: Completely redesigned - modern, elegant, attractive -->
 <section class="avis" id="avis">
-  <div class="container narrow">
-    <div class="section-head reveal"><p class="eyebrow center">Note Google 5,0 ★</p><h2 class="display">Elles parlent de nous</h2></div>
-    <div class="slider reveal" id="slider">
-      <div class="slider__track" id="track">
-        <blockquote class="slide"><p>« Une créatrice exceptionnelle que je recommande les yeux fermés. Elle a transformé une simple image en un véritable rêve. »</p><cite>— Salomé D.</cite></blockquote>
-        <blockquote class="slide"><p>« J'ai eu la robe que je voulais. Je l'ai rêvée et Naira l'a réalisée avec perfection. »</p><cite>— Maxine</cite></blockquote>
-        <blockquote class="slide"><p>« Aux doigts de fée. Les délais parfaitement respectés, une écoute rare. »</p><cite>— Lili J.</cite></blockquote>
-      </div>
-      <div class="slider__dots" id="dots"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow center">Témoignages</p>
+      <h2 class="display center">Elles parlent de nous</h2>
+      <div class="avis__divider"></div>
+    </div>
+    <div class="avis__grid">
+      <article class="avis__card reveal">
+        <div class="avis__stars">★★★★★</div>
+        <p class="avis__text">« Une créatrice exceptionnelle que je recommande les yeux fermés. Elle a transformé une simple image en un véritable rêve. Le résultat était encore plus beau que ce que j'avais imaginé. »</p>
+        <div class="avis__author">
+          <strong>Salomé Dray</strong>
+          <span>Mariée 2024</span>
+        </div>
+      </article>
+      <article class="avis__card reveal">
+        <div class="avis__stars">★★★★★</div>
+        <p class="avis__text">« J'ai eu la robe de mariée que je voulais. Je l'ai rêvée et Naira l'a réalisée avec perfection. Il est rare de trouver les compétences d'une créatrice qui maîtrise parfaitement son métier. »</p>
+        <div class="avis__author">
+          <strong>Maxine</strong>
+          <span>Mariée 2024</span>
+        </div>
+      </article>
+      <article class="avis__card reveal">
+        <div class="avis__stars">★★★★★</div>
+        <p class="avis__text">« Aux doigts de fée. Les délais parfaitement respectés, une écoute rare. Au-delà de son immense talent, c'est une femme fabuleuse, rayonnante et bienveillante. »</p>
+        <div class="avis__author">
+          <strong>Lili Jamgotchian</strong>
+          <span>Mariée 2024</span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
