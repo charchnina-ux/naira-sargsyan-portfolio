@@ -168,3 +168,25 @@ section{padding:7rem 0}
 }
 .brand__name{font-size:1.05rem;letter-spacing:.18em}
 .brand__tag{font-size:.5rem;letter-spacing:.4em;margin-top:.35rem}
+/* Elegant gold underline animation for menu links */
+.nav__menu a {
+  position: relative;
+}
+.nav__menu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -5px;
+  left: 50%;
+  background-color: var(--gold);
+  transition: all 0.4s ease;
+}
+.nav__menu a:hover::after {
+  width: 100%;
+  left: 0;
+}
+/* Keep the underline for the 'Rendez-vous' button too */
+.nav__cta::after {
+  display: none; 
+}
