@@ -1,51 +1,108 @@
-:root {
-    --primary-color: #1a1a1a;
-    --accent-color: #c5a059;
-    --bg-light: #faf9f6;
-    --bg-white: #ffffff;
-    --text-gray: #555555;
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Montserrat', sans-serif;
-}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naira Sargsyan | Créatrice de Robes sur Mesure</title>
+    <meta name="description" content="Créatrice de robes de mariée et de soirée sur mesure à Marseille. 35 ans d'expérience, savoir-faire artisanal Made in France.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { font-family: var(--font-body); color: var(--primary-color); background-color: var(--bg-light); line-height: 1.6; }
-h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; }
-.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 1rem; }
-.section-subtitle { text-align: center; max-width: 700px; margin: 0 auto 3rem auto; color: var(--text-gray); }
+    <nav class="navbar">
+        <div class="logo">Naira Sargsyan</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#atelier">L'Atelier</a></li>
+            <li><a href="#temoignages">Témoignages</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
+        </ul>
+    </nav>
 
-.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 5%; background-color: var(--bg-white); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-.logo { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 600; }
-.nav-links { display: flex; list-style: none; }
-.nav-links li { margin-left: 2rem; }
-.nav-links a { text-decoration: none; color: var(--primary-color); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
-.btn-nav { border: 1px solid var(--primary-color); padding: 0.5rem 1.5rem; }
+    <header id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Créatrice de Robe de Mariée <br><em>sur Mesure</em></h1>
+            <p>Votre boutique de robe de mariée et de soirée sur mesure à Marseille & Monaco.</p>
+            <a href="#collections" class="btn-primary">Découvrir nos collections</a>
+        </div>
+    </header>
 
-.hero { height: 90vh; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1594552072238-b8a33785b261?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--bg-white); }
-.hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; }
-.hero-content h1 em { font-style: italic; color: var(--accent-color); }
-.btn-primary { display: inline-block; padding: 1rem 2.5rem; background-color: var(--accent-color); color: var(--bg-white); text-decoration: none; text-transform: uppercase; margin-top: 1rem; }
+    <section id="atelier" class="section about">
+        <div class="container">
+            <h2 class="section-title">Une Création Unique à Votre Mesure</h2>
+            <p class="section-subtitle">Parce que chaque femme est unique, la créatrice Naira Sargsyan met à profit son expérience pour concevoir une robe adaptée à vos mesures et à vos envies.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🇫🇷 Made in France</h3>
+                    <p>Toutes nos créations sont confectionnées au sein de notre atelier dans le sud de la France.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>✨ 35 Ans d'Expérience</h3>
+                    <p>Bénéficiez d'un savoir-faire artisanal pour un confort inégalé et des finitions sans failles.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>👗 Personnalisation</h3>
+                    <p>Soyez accompagnée étape par étape par notre créatrice, de la conception à la dernière retouche.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-.section { padding: 5rem 5%; }
-.container { max-width: 1200px; margin: 0 auto; }
-.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
-.feature-card { background: var(--bg-white); padding: 2.5rem; text-align: center; border: 1px solid #eee; }
-.feature-card h3 { color: var(--accent-color); margin-bottom: 1rem; }
+    <section id="collections" class="section collections">
+        <div class="container">
+            <h2 class="section-title">Nos Collections</h2>
+            <div class="collection-grid">
+                <div class="collection-item">
+                    <div class="collection-text">
+                        <h3>Robes de Mariée</h3>
+                        <p>Osez être exceptionnelle dans une robe de mariée unique, dessinée et réalisée exclusivement pour vous.</p>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="collection-text">
+                        <h3>Robes de Soirée</h3>
+                        <p>Soyez audacieuse et osez porter une robe de soirée sur mesure, adaptée à votre style.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-.collections { background-color: var(--bg-white); }
-.collection-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 2rem; }
-.collection-item { background: var(--bg-light); padding: 3rem; text-align: center; }
+    <section id="temoignages" class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Elles Parlent de Nous</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="review-text">"Une créatrice exceptionnelle que je recommande les yeux fermés ! Elle a réussi à transformer une simple image en un véritable rêve."</p>
+                    <p class="review-author">— Salome Dray</p>
+                </div>
+                <div class="review-card">
+                    <p class="review-text">"J'ai eu la robe de mariée que je voulais. Je l'ai rêvé et Naira me l'a réalisé avec perfection."</p>
+                    <p class="review-author">— Maxine</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-.testimonials { background-color: var(--bg-light); }
-.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-.review-card { background: var(--bg-white); padding: 2rem; border-left: 3px solid var(--accent-color); }
-.review-text { font-style: italic; color: var(--text-gray); margin-bottom: 1rem; }
-.review-author { font-weight: 600; font-family: var(--font-heading); }
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contactez l'Atelier</h2>
+            <p class="section-subtitle">Prenez rendez-vous pour un essayage personnalisé.</p>
+            <div class="contact-info">
+                <div class="info-item">
+                    <h4>📍 Adresse</h4>
+                    <p>184 Boulevard de Sainte Marguerite<br>13009 Marseille, France</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-.contact { background-color: var(--primary-color); color: var(--bg-white); text-align: center; }
-.contact .section-title { color: var(--bg-white); }
-.contact-info { display: flex; justify-content: center; gap: 3rem; margin-top: 2rem; }
-.info-item h4 { color: var(--accent-color); margin-bottom: 0.5rem; }
+    <footer>
+        <p>&copy; 2024 Maison Naira Sargsyan. Tous droits réservés.</p>
+    </footer>
 
-footer { background-color: #111; color: #777; text-align: center; padding: 1.5rem; font-size: 0.85rem; }
+</body>
+</html>
